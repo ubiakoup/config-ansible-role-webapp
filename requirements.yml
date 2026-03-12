@@ -1,0 +1,2 @@
+# Installer le role pour wordpress
+- src: https://github.com/ubiakoup/ansible-role-webapp.git

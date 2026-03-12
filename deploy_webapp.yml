@@ -1,0 +1,11 @@
+---
+- name: Deploy webapp 
+- hosts: prod
+  become: true
+
+  vars:
+   container_name: webapp_prod
+   container_port: 8080
+ 
+  roles:
+    - { role: webapp}
