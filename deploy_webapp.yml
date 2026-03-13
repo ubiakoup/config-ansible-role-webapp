@@ -1,6 +1,6 @@
 ---
 - name: Deploy webapp 
-- hosts: prod
+  hosts: prod
   become: true
 
   vars:
@@ -8,4 +8,4 @@
    container_port: 8080
  
   roles:
-    - { role: webapp}
+    - role: ansible-role-webapp
